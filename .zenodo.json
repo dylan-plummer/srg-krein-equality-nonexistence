@@ -1,0 +1,11 @@
+{
+  "title": "Characteristic vectors and strongly regular graphs at Krein equality",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Preprint, scripts and data: a congruence for characteristic vectors of integral tight frames from strongly regular graphs at Krein equality, with nonexistence results for triangle-free Krein graphs Kre(t), t = 4 mod 8, related designs and further parameter families.",
+  "creators": [
+    {"name": "Plummer, Dylan", "affiliation": "Case Western Reserve University School of Medicine, Cleveland, Ohio, USA", "orcid": "0000-0002-8901-5369"}
+  ],
+  "keywords": ["strongly regular graph", "Krein condition", "integral lattice", "characteristic vector", "nonexistence"],
+  "license": "cc-by-4.0"
+}
